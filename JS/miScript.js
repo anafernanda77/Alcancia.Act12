@@ -1,6 +1,3 @@
-// miScript.js (versión robusta)
- 
-// --- Helpers para storage seguros ---
 function leerMovimientosDesdeStorage() {
   try {
     const raw = localStorage.getItem("movimientos");
@@ -110,4 +107,5 @@ actualizarPantalla();
 window.estadoAlcancia = function() {
   console.log({ saldo, movimientos });
 };
+
  
